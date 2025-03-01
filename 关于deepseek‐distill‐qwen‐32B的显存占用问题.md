@@ -3,24 +3,24 @@
 1- generator的device设置为"cpu"：
 
 A770的显存基本不会被占用，利用率也是0%：
-![image](https://github.com/user-attachments/assets/56f0e355-a49a-425d-9e62-4e0223f7230c)
+![image](https://github.com/user-attachments/assets/5605359e-05df-4f28-98d5-a2ac54e2e5f7)
 
 进程列表里也看不到占用显存的进程：
-![image](https://github.com/user-attachments/assets/aeaeb442-f8bf-4d68-9a7b-a8f5db11871a)
+![image](https://github.com/user-attachments/assets/e433498e-c3f2-45b7-a549-f5d3bd0edd46)
 
 回答问题时cpu占用率会稳定在800%上下，内存占用率在31.5%上下：
-![image](https://github.com/user-attachments/assets/060c6c28-a56e-4433-95f8-c12f7677a43a)
+![image](https://github.com/user-attachments/assets/b4fa92e2-cb4f-4ee4-9405-76fa26c906a9)
 
 2- generator的device设置为"auto"：
 
 A770的显存被占满，利用率偶尔出现一次65%左右的波动：
-![image](https://github.com/user-attachments/assets/0e84297b-69fc-4222-a940-a58cde96f72b)
+![image](https://github.com/user-attachments/assets/6cc059e6-ca76-42f2-b100-d4963ea69fc8)
 
 进程列表里可以看到，edgecraftrag.server占用了20G上下的显存（123%）：
-![image](https://github.com/user-attachments/assets/9e6d5832-3ffc-40a9-9d21-444891c9aa04)
+![image](https://github.com/user-attachments/assets/ae59e38b-4ba8-4f3a-b0ff-9096107ec92c)
 
 回答问题时cpu占用率会稳定在70%上下，内存占用率在17.7%上下：
-![image](https://github.com/user-attachments/assets/133f112d-b00e-401e-837b-8cc9ad683252)
+![image](https://github.com/user-attachments/assets/5c18a151-69a4-466d-a128-abb7f5bea4e3)
 
 我大概估算了一下，每10亿float32类型参数（4字节）会占用10^9*4/1024/1024/1024 ~= 3.73G ~= 4G，依次可以推出：
 
